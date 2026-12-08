@@ -14,30 +14,30 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami prints Charbel Assaad, Full-Stack Engineer; cat stack.txt lists React, Next.js, TypeScript, Node.js, Docker and Swift; ./ship ends with Built clean. Built scalable. Built right." />
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami prints Charbel Assaad, Full-Stack Engineer. cat stack.txt lists web: React, Next.js, TypeScript, Sass, Vite; backend: Node.js, NestJS, Express, Rust; mobile: Flutter, React Native, Swift; cms+ops: Sanity, Docker, Vercel, Git. ./ship ends with Built clean. Built scalable. Built right." />
 </p>
 
 ## 💡 What I do
 
-I design and build **scalable web applications**: from the frontend UI to the backend systems and the infrastructure underneath.
+I design and build **scalable web and mobile applications**: from the UI people touch to the backend systems and the infrastructure underneath.
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">🌐<br/><b>Modern web platforms</b></td>
-    <td align="center" width="33%">⚡<br/><b>High-performance<br/>React / Next.js apps</b></td>
-    <td align="center" width="33%">🧩<br/><b>Custom CMS<br/>architectures</b></td>
+    <td align="center" width="33%">⚡<br/><b>High-performance web apps</b><br/><sub>React · Next.js</sub></td>
+    <td align="center" width="33%">📱<br/><b>Cross-platform mobile apps</b><br/><sub>Flutter · React Native</sub></td>
+    <td align="center" width="33%">🧩<br/><b>Custom &amp; headless CMS</b><br/><sub>Sanity</sub></td>
   </tr>
   <tr>
-    <td align="center">🔌<br/><b>API integrations &amp;<br/>system automation</b></td>
-    <td align="center">🐳<br/><b>Dockerized production<br/>environments</b></td>
-    <td align="center">🍎<br/><b>Native macOS<br/>tools in Swift</b></td>
+    <td align="center">🔌<br/><b>APIs &amp; automation</b><br/><sub>NestJS · Express · Node.js</sub></td>
+    <td align="center">🦀<br/><b>Native &amp; systems code</b><br/><sub>Rust · Swift</sub></td>
+    <td align="center">🐳<br/><b>Production infrastructure</b><br/><sub>Docker · Vercel</sub></td>
   </tr>
 </table>
 
 ## 🛠️ My toolbox
 
 <p align="center">
-  <img src="./assets/orbit.svg" width="100%" alt="My stack orbiting my initials: React, Next.js, TypeScript and Node.js on the inner ring; Docker, Swift, Sass, Vite, Vercel and Git on the outer ring" />
+  <img src="./assets/orbit.svg" width="100%" alt="My stack orbiting my initials: React, NestJS, TypeScript, Express, Next.js and Node.js on the inner ring; Flutter, Swift, React Native, Rust, Docker, Sanity, Vite, Git, Vercel and Sass on the outer ring" />
 </p>
 
 ## 🚀 Featured project
